@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 1024 1024"
+	 style="enable-background:new 0 0 1024 1024;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+	.st1{fill:url(#SVGID_00000003073253686339127710000000237367390983753365_);}
+	.st2{fill:none;stroke:#B9C8E7;stroke-width:4;}
+	.st3{fill:none;stroke:#7EA2E1;stroke-width:18;stroke-linecap:round;}
+	.st4{fill:#7EA2E1;}
+	.st5{stroke:#E98866;stroke-width:18;stroke-linecap:round;}
+	.st6{fill:#FFFFFF;stroke:#8A9BBE;stroke-width:4;}
+	.st7{fill:#274D8D;}
+	.st8{fill:none;stroke:#274D8D;stroke-width:12;stroke-linecap:round;}
+	.st9{fill:#FFFFFF;stroke:#4675C4;stroke-width:9;}
+	.st10{fill:#C8D4EC;}
+	.st11{fill:none;stroke:#274D8D;stroke-width:8;stroke-linecap:round;}
+	.st12{fill:#DCE5F6;}
+	.st13{opacity:0.7;stroke:#FFFFFF;stroke-width:6;enable-background:new    ;}
+	.st14{fill:#9EB9ED;}
+	.st15{fill:#A8C0EE;}
+	.st16{fill:#AFC7F1;}
+	.st17{fill:none;stroke:#7EA2E1;stroke-width:3;}
+</style>
+<g id="layer-background" inkscape:label="Background">
+	
+		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="-446.0635" y1="1052.9736" x2="-446.0635" y2="1051.9736" gradientTransform="matrix(1024 0 0 -1024 457281 1078245)">
+		<stop  offset="0" style="stop-color:#F9FAFC"/>
+		<stop  offset="1" style="stop-color:#F3F5F9"/>
+	</linearGradient>
+	<rect class="st0" width="1024" height="1024"/>
+</g>
+<g id="layer-blob" inkscape:label="Soft Blob">
+	
+		<linearGradient id="SVGID_00000130621141543391715910000010505547197517879738_" gradientUnits="userSpaceOnUse" x1="-446.297" y1="1052.9342" x2="-445.297" y2="1051.9342" gradientTransform="matrix(627.3015 0 0 -480.4124 280162.4688 506120.2188)">
+		<stop  offset="0" style="stop-color:#EEF2FA"/>
+		<stop  offset="1" style="stop-color:#E8EDF8"/>
+	</linearGradient>
+	<path style="fill:url(#SVGID_00000130621141543391715910000010505547197517879738_);" d="M212,463c26-112,145-190,277-190
+		c147,0,283,61,329,163c45,98-15,233-127,285c-108,50-235,35-341,3C259,697,183,595,212,463z"/>
+</g>
+<g id="layer-decor" inkscape:label="Decorative Elements">
+	<circle class="st2" cx="164" cy="356" r="15"/>
+	<circle class="st2" cx="839" cy="349" r="12"/>
+	<path class="st2" d="M906,516h24 M918,504v24"/>
+</g>
+<g id="layer-illustration" inkscape:label="Illustration">
+	<g id="wifi">
+		<path class="st3" d="M414,302c64-58,134-72,195-58c41,9,83,29,120,61"/>
+		<path class="st3" d="M452,352c44-37,92-48,137-39c31,6,63,22,91,43"/>
+		<path class="st3" d="M490,402c30-23,60-30,86-25c20,4,40,15,57,31"/>
+		<circle class="st4" cx="556" cy="449" r="16"/>
+		<path class="st5" d="M445,468l215-214"/>
+	</g>
+	<g id="router" transform="translate(0,18)">
+		<path class="st6" d="M387,528h250c14.4,0,26,11.6,26,26v56c0,14.4-11.6,26-26,26H387c-14.4,0-26-11.6-26-26v-56
+			C361,539.6,372.6,528,387,528z"/>
+		<path class="st7" d="M386,618h16c3.3,0,6,2.7,6,6v3c0,3.3-2.7,6-6,6h-16c-3.3,0-6-2.7-6-6v-3C380,620.7,382.7,618,386,618z"/>
+		<path class="st7" d="M623,618h16c3.3,0,6,2.7,6,6v3c0,3.3-2.7,6-6,6h-16c-3.3,0-6-2.7-6-6v-3C617,620.7,619.7,618,623,618z"/>
+		<line class="st8" x1="418" y1="526" x2="418" y2="456"/>
+		<line class="st8" x1="606" y1="526" x2="606" y2="456"/>
+		<circle class="st9" cx="433" cy="582" r="15"/>
+		<circle class="st10" cx="514" cy="582" r="7"/>
+		<circle class="st10" cx="551" cy="582" r="7"/>
+		<circle class="st10" cx="588" cy="582" r="7"/>
+		<circle class="st10" cx="625" cy="582" r="7"/>
+		<path class="st11" d="M661,616c48,0,70,0,95,0"/>
+		<path class="st11" d="M756,616c30,0,27,27,27,39"/>
+		<path class="st11" d="M783,655h18"/>
+		<path class="st7" d="M802,643l17,11l-17,11"/>
+	</g>
+	<g id="plant">
+		<path class="st12" d="M247,590h64c3.3,0,6,2.7,6,6v74c0,3.3-2.7,6-6,6h-64c-3.3,0-6-2.7-6-6v-74C241,592.7,243.7,590,247,590z"/>
+		<path class="st13" d="M250,634h59"/>
+		<path class="st14" d="M280,542c-38,0-56,48-7,83"/>
+		<path class="st15" d="M300,516c46,7,59,65,11,97"/>
+		<path class="st16" d="M260,577c-22-2-39,32-3,53"/>
+		<line class="st17" x1="286" y1="545" x2="286" y2="588"/>
+		<line class="st17" x1="275" y1="581" x2="297" y2="607"/>
+	</g>
+</g>
+</svg>

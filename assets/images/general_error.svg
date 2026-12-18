@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 1024 1024"
+	 style="enable-background:new 0 0 1024 1024;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+	.st1{fill:url(#SVGID_00000170258488861622382950000008692547999339613335_);}
+	.st2{fill:#D8E0F1;}
+	.st3{fill:url(#SVGID_00000153685474055307808520000011416458796479676321_);}
+	.st4{fill:#FFFFFF;}
+	.st5{fill:#FFFFFF;stroke:#CCD6EA;stroke-width:4;}
+	.st6{fill:url(#SVGID_00000093857351496698195570000012631755708466594997_);}
+	
+		.st7{opacity:0.9;fill:none;stroke:#FFFFFF;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;enable-background:new    ;}
+	.st8{stroke:#426EB5;stroke-width:8;stroke-linecap:round;}
+	.st9{fill:none;stroke:#426EB5;stroke-width:10;stroke-linecap:round;}
+	.st10{fill:none;stroke:#D4DCEF;stroke-width:8;stroke-linecap:round;}
+	.st11{fill:none;stroke:#7E8FBA;stroke-width:6;}
+	.st12{fill:#A8C0EE;}
+	.st13{fill:#F8FBFF;}
+	.st14{fill:#A7BEE9;}
+</style>
+<g id="layer-background" inkscape:label="Background">
+	
+		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="-446.0635" y1="1052.9736" x2="-446.0635" y2="1051.9736" gradientTransform="matrix(1024 0 0 -1024 457281 1078245)">
+		<stop  offset="0" style="stop-color:#F9FAFC"/>
+		<stop  offset="1" style="stop-color:#F3F5F9"/>
+	</linearGradient>
+	<rect class="st0" width="1024" height="1024"/>
+</g>
+<g id="layer-blob" inkscape:label="Soft Blob">
+	
+		<linearGradient id="SVGID_00000019661278986913796630000008914402570431452585_" gradientUnits="userSpaceOnUse" x1="-446.3236" y1="1052.9449" x2="-445.3236" y2="1051.9449" gradientTransform="matrix(662.7204 0 0 -473.9513 295980.4688 499325.25)">
+		<stop  offset="0" style="stop-color:#EEF2FA"/>
+		<stop  offset="1" style="stop-color:#E8EDF8"/>
+	</linearGradient>
+	<path style="fill:url(#SVGID_00000019661278986913796630000008914402570431452585_);" d="M230,374c38-56,106-87,183-92
+		c79-5,166,35,240,16c81-21,168,13,194,90c24,70-21,147-7,215c15,74-35,143-110,151c-85,10-155-41-230-33c-83,9-158,65-222,12
+		c-63-52-68-132-81-202C185,466,191,430,230,374z"/>
+</g>
+<g id="layer-clouds" inkscape:label="Clouds">
+	<path class="st2" d="M179,441c14-24,54-23,65,3c20-12,46,1,49,23H168C169,455,172,449,179,441z"/>
+	<path class="st2" d="M776,456c12-21,50-20,60,4c19-11,43,2,46,23H766C767,472,770,465,776,456z"/>
+</g>
+<g id="layer-illustration" inkscape:label="Illustration">
+	<g id="warning" transform="translate(0,8)">
+		
+			<linearGradient id="SVGID_00000137845544485251413600000011284873517244008379_" gradientUnits="userSpaceOnUse" x1="-445.5367" y1="1044.7706" x2="-444.5367" y2="1043.7706" gradientTransform="matrix(283.4032 0 0 -234 126500.5391 244965)">
+			<stop  offset="0" style="stop-color:#F5A07F"/>
+			<stop  offset="1" style="stop-color:#E97E5E"/>
+		</linearGradient>
+		<path style="fill:url(#SVGID_00000137845544485251413600000011284873517244008379_);" d="M270,678l116-200c5.3-10.7,12.7-16,22-16
+			s16.7,5.3,22,16l116,200c6.7,12,4.3,18-7,18H277C265.7,696,263.3,690,270,678z"/>
+		<path class="st4" d="M408,537L408,537c7.7,0,14,6.3,14,14v65c0,7.7-6.3,14-14,14l0,0c-7.7,0-14-6.3-14-14v-65
+			C394,543.3,400.3,537,408,537z"/>
+		<circle class="st4" cx="408" cy="660" r="12"/>
+	</g>
+	<g id="browser">
+		<path class="st5" d="M380,321h306c11,0,20,9,20,20v292c0,11-9,20-20,20H380c-11,0-20-9-20-20V341C360,330,369,321,380,321z"/>
+		
+			<linearGradient id="SVGID_00000146461590549808139870000014244324278788627896_" gradientUnits="userSpaceOnUse" x1="-445.2081" y1="1052.625" x2="-445.2081" y2="1051.625" gradientTransform="matrix(346 0 0 -72 154575 76110)">
+			<stop  offset="0" style="stop-color:#2A4F90"/>
+			<stop  offset="1" style="stop-color:#183A77"/>
+		</linearGradient>
+		<path style="fill:url(#SVGID_00000146461590549808139870000014244324278788627896_);" d="M380,321h306c11,0,20,9,20,20v32
+			c0,11-9,20-20,20H380c-11,0-20-9-20-20v-32C360,330,369,321,380,321z"/>
+		<circle class="st4" cx="399" cy="357" r="8"/>
+		<circle class="st4" cx="427" cy="357" r="8"/>
+		<circle class="st4" cx="455" cy="357" r="8"/>
+		<path class="st7" d="M600,321l-25,44l25,28"/>
+		<g id="sad-face">
+			<path class="st8" d="M462,447l23,23 M485,447l-23,23"/>
+			<path class="st8" d="M573,447l23,23 M596,447l-23,23"/>
+			<path class="st9" d="M475,540c32-32,79-32,111,0"/>
+		</g>
+		<line class="st10" x1="445" y1="589" x2="621" y2="589"/>
+		<line class="st10" x1="445" y1="617" x2="612" y2="617"/>
+		<line class="st10" x1="445" y1="645" x2="580" y2="645"/>
+		<path class="st11" d="M645,321l-15,69l28,28"/>
+		<path class="st11" d="M662,552l-14,58l15,18"/>
+	</g>
+	<g id="gear" transform="translate(728,586)">
+		<path class="st12" d="M59,0l17,18l24-6l7,24l24,8l-6,24l18,17l-18,17l6,24l-24,8l-7,24l-24-6l-17,18l-17-18l-24,6l-7-24l-24-8
+			l6-24l-18-17l18-17l-6-24l24-8l7-24l24,6L59,0z"/>
+		<circle class="st13" cx="59" cy="61" r="28"/>
+	</g>
+	<g id="debris">
+		<circle class="st14" cx="689" cy="675" r="7"/>
+		<circle class="st14" cx="710" cy="684" r="5"/>
+		<circle class="st14" cx="677" cy="691" r="4"/>
+	</g>
+</g>
+</svg>

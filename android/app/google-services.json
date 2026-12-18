@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "511097265139",
+    "project_id": "kkhp-multiple-apps",
+    "storage_bucket": "kkhp-multiple-apps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511097265139:android:d68828145d80dd19439086",
+        "android_client_info": {
+          "package_name": "com.cms.kkph"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXfgtXewna1_DOVpkmLTe68gFg_u6zt8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
