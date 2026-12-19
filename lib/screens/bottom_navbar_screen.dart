@@ -15,8 +15,8 @@ import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/widgets/bottombar_item_widget.dart';
 import 'package:complain_management/widgets/custom_error_widget.dart';
 
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 final GlobalKey<BottomNavScreenState> dashboardKey = GlobalKey<BottomNavScreenState>();

@@ -7,8 +7,8 @@ import 'package:complain_management/utils/date_formatter.dart';
 import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/widgets/custom_marquee_widget.dart';
 import 'package:complain_management/widgets/read_more_widget.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CompletionDetailsScreen extends StatefulWidget {
   const CompletionDetailsScreen({

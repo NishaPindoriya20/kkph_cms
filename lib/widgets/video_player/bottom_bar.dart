@@ -1,6 +1,6 @@
 import 'package:complain_management/widgets/video_player/format.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Bottom control row: scrub slider, time, speed, lock, fullscreen.
 class BottomBar extends StatelessWidget {

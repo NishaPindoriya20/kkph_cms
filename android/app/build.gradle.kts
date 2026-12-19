@@ -9,7 +9,7 @@ plugins {
 
 android {
     namespace = "com.cms.kkph"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

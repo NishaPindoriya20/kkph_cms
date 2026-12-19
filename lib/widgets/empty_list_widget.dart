@@ -1,7 +1,7 @@
 import 'package:complain_management/localization/localization_extension.dart';
 import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/widgets/custom_error_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class EmptyListwidget extends StatelessWidget {
   const EmptyListwidget({

@@ -10,8 +10,8 @@ import 'package:complain_management/widgets/video_player/sheets.dart';
 import 'package:complain_management/widgets/video_player/side_indicator.dart';
 import 'package:complain_management/widgets/video_player/source_resolver.dart';
 import 'package:complain_management/widgets/video_player/top_bar.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:screen_brightness/screen_brightness.dart';
 

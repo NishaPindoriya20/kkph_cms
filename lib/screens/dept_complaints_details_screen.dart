@@ -19,7 +19,7 @@ import 'package:complain_management/utils/uiutils.dart';
 import 'package:complain_management/widgets/custom_button_widget.dart';
 import 'package:complain_management/widgets/custom_error_widget.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 final deptComplaintDetailsGlobalKey = GlobalKey<DeptComplaintsDetailsScreenState>();

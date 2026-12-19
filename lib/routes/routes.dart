@@ -23,8 +23,8 @@ import 'package:complain_management/screens/ward_selection_screen.dart';
 import 'package:complain_management/screens/discussion_communication_screen.dart';
 import 'package:complain_management/widgets/video_player/custom_video_player.dart';
 
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 // ignore: avoid_classes_with_only_static_members
 class Routes {

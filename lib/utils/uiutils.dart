@@ -3,7 +3,7 @@ import 'dart:ui';
 import 'package:complain_management/widgets/custom_errorMsg_overlay_container.dart';
 import 'package:complain_management/constants/constant.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 class UiUtils {

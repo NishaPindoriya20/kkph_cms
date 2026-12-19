@@ -1,7 +1,7 @@
 import 'package:complain_management/localization/localization_extension.dart';
 import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/widgets/custom_button_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ConformationDialogWidget extends StatelessWidget {
   const ConformationDialogWidget({required this.isLoading, required this.onYesTap, required this.text, this.subText, super.key});

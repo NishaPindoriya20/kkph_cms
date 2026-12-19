@@ -1,5 +1,5 @@
 import 'package:complain_management/localization/localization_extension.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 
 class Validator {
   Validator._();

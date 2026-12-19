@@ -14,7 +14,7 @@ import 'package:complain_management/screens/discussion_communication_screen.dart
 import 'package:complain_management/screens/home_page.dart';
 import 'package:complain_management/screens/task_screen.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 

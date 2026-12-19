@@ -2,8 +2,8 @@ import 'package:complain_management/cubit/public_config_cubit.dart';
 import 'package:complain_management/localization/localization_extension.dart';
 import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/utils/uiutils.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:url_launcher/url_launcher.dart';
 

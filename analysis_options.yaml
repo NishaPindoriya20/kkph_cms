@@ -8,6 +8,12 @@ analyzer:
     - test/**
     - build/**
     - lib/generated_plugin_registrant.dart
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
 
 # Linter rules configuration
 linter:

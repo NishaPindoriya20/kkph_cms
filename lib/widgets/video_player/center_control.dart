@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Center play/pause button. Seeking is done by double-tapping the sides.
 class CenterControls extends StatelessWidget {

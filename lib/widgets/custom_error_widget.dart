@@ -4,7 +4,7 @@ import 'package:complain_management/constants/app_images.dart';
 import 'package:complain_management/localization/localization_extension.dart';
 import 'package:complain_management/utils/num_extension.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum CustomErrorType {
   noInternet(AppImages.noInternetImage),

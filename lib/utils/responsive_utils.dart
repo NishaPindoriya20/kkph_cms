@@ -1,6 +1,6 @@
 
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The core logic engine for responsive calculations.
 class ResponsiveUtils {

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Full-surface gesture handler over the video. Pure UI: it reports intent
 /// through callbacks and owns only the ripple animation.

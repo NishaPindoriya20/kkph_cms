@@ -1,5 +1,5 @@
 import 'package:complain_management/widgets/custom_image_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FullScreenImageViewer extends StatefulWidget {
   const FullScreenImageViewer({

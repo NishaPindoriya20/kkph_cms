@@ -6,7 +6,7 @@ import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/widgets/custom_error_widget.dart';
 import 'package:complain_management/widgets/custom_paginated_listview_widget.dart';
 import 'package:complain_management/widgets/empty_list_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class WardSelectionScreen extends StatefulWidget {

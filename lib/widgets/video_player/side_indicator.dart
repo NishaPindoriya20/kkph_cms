@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Transient brightness/volume indicator shown on the left or right edge while
 /// the user drags vertically. Pure presentation — value is 0..1.

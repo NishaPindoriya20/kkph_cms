@@ -13,8 +13,8 @@ import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/widgets/custom_image_widget.dart';
 import 'package:complain_management/widgets/custom_marquee_widget.dart';
 import 'package:complain_management/widgets/custom_shimmer_widget.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ProfileScreen extends StatefulWidget {

@@ -2,7 +2,7 @@ import 'package:complain_management/localization/localization_extension.dart';
 import 'package:complain_management/model/complaint_model.dart';
 import 'package:complain_management/screens/widgets/attachment_widget.dart';
 import 'package:complain_management/utils/num_extension.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ComplaitantMediaWidget extends StatelessWidget {
   const ComplaitantMediaWidget({

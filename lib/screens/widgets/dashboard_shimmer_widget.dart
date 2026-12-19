@@ -1,7 +1,7 @@
 import 'package:complain_management/utils/num_extension.dart';
 import 'package:complain_management/widgets/custom_shimmer_widget.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DashboardShimmerWidget extends StatelessWidget {
   const DashboardShimmerWidget({super.key});
